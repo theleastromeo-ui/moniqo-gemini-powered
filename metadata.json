@@ -1,0 +1,6 @@
+{
+  "name": "FinTrack",
+  "description": "A progressive web app for tracking finances, budgets, and investments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
